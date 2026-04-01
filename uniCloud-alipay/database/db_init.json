@@ -1,0 +1,20 @@
+{
+  "opendb-admin-users": {
+    "permission": {
+      "read": "auth.uid != null",
+      "create": "auth.uid != null",
+      "update": "auth.uid != null",
+      "delete": "auth.uid != null"
+    }
+  },
+  "opendb-files": {
+    "data": [
+      {
+        "_id": "file_001",
+        "name": "default-avatar.png",
+        "url": "https://example.com/avatar.png",
+        "category": "avatar"
+      }
+    ]
+  }
+}

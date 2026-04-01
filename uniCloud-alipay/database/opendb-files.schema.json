@@ -1,0 +1,38 @@
+{
+  "bsonType": "object",
+  "required": ["name", "url"],
+  "properties": {
+    "_id": {
+      "description": "文件ID"
+    },
+    "name": {
+      "bsonType": "string",
+      "title": "文件名"
+    },
+    "url": {
+      "bsonType": "string",
+      "title": "文件地址"
+    },
+    "size": {
+      "bsonType": "int",
+      "title": "文件大小(字节)"
+    },
+    "type": {
+      "bsonType": "string",
+      "title": "文件类型"
+    },
+    "category": {
+      "bsonType": "string",
+      "title": "分类",
+      "enum": ["avatar", "system", "document", "other"]
+    },
+    "uploader": {
+      "bsonType": "string",
+      "title": "上传者ID"
+    },
+    "createTime": {
+      "bsonType": "timestamp",
+      "title": "上传时间"
+    }
+  }
+}
